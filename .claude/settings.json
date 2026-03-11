@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:/Digital_FTE_FINALE/ralph_hook.py"
+          }
+        ]
+      }
+    ]
+  }
+}
